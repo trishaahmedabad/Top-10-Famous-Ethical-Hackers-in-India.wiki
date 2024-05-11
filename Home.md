@@ -1,9 +1,9 @@
-Welcome to the Top-10-Famous-Ethical-Hackers-in-India wiki!
+Welcome to the Top 10 Famous Ethical Hackers in India!
 
 ![WhatsApp Image 2024-05-11 at 4 35 11 PM](https://github.com/trishaahmedabad/Top-10-Famous-Ethical-Hackers-in-India/assets/169552958/4840597b-9347-42c1-9889-e3aeed7019ab)
 
 
-**Top 10 Hackers in India**
+**Top 10 Ethical Hackers in India**
 India's reputation as a global hub for information technology extends to its vibrant community of hackers and cybersecurity experts. These professionals range from ethical hackers who safeguard digital frontiers to penetration testers who expose vulnerabilities. This list highlights 10 of the most esteemed hackers in India, each contributing uniquely to enhancing cybersecurity and building safer digital environments.
 
 **1. Falgun Rathod**
